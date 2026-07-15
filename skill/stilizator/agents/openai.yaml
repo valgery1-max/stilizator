@@ -1,0 +1,4 @@
+interface:
+  display_name: "Стилизатор"
+  short_description: "Улучшает стиль и синтаксис русского текста"
+  default_prompt: "Используй $stilizator, чтобы отредактировать стиль этого русского текста."
