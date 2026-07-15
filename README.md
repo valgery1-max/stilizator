@@ -6,7 +6,7 @@
 
 ## Установка в Codex
 
-Скопируйте папку `skill/stilizator` в пользовательский каталог навыков:
+Склонируйте репозиторий или скопируйте его содержимое в пользовательский каталог навыков:
 
 - macOS и Linux: `~/.agents/skills/stilizator`
 - Windows: `%USERPROFILE%\.agents\skills\stilizator`
@@ -15,7 +15,7 @@
 
 ## Установка в Claude Code
 
-Скопируйте папку `skill/stilizator` в пользовательский каталог навыков:
+Склонируйте репозиторий или скопируйте его содержимое в пользовательский каталог навыков:
 
 - macOS и Linux: `~/.claude/skills/stilizator`
 - Windows: `%USERPROFILE%\.claude\skills\stilizator`
@@ -29,10 +29,13 @@
 ## Состав пакета
 
 ```text
-skill/stilizator/
+stilizator/
 ├── SKILL.md
-└── agents/
-    └── openai.yaml
+├── agents/
+│   └── openai.yaml
+├── dist/
+│   └── stilizator.zip
+└── README.md
 ```
 
 Навык использует только содержимое собственной папки: ему не нужны соседние навыки, локальные корпуса, абсолютные пути, программы или сетевые сервисы.
